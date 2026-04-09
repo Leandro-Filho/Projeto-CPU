@@ -44,4 +44,4 @@ Para cumprir o padrão de qualidade da arquitetura, a ALU foi desenvolvida para 
 
 Para ver a máquina a funcionar na prática, com o teste de mesa rodando instrução por instrução e a explicação detalhada de cada bloco e do ciclo Busca/Execução, assista ao vídeo de apresentação do projeto.
 
-### Clique Aqui para assistir ao vídeo no YouTube[https://youtu.be/q9ARAx8xTaE?si=vtkOjq-PaGN5cCip]
+### Clique Aqui para assistir ao vídeo no YouTube[https://www.youtube.com/watch?v=7h8i80o4QSI]
